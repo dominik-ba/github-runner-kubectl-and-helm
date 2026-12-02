@@ -40,8 +40,8 @@ jobs:
         with:
           context: .
           push: true
-          tags: test
-          labels: test
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
 
       - name: Build and publish Docker Image to GitHub Packages Registry
         # You may pin to the exact commit or the version.
